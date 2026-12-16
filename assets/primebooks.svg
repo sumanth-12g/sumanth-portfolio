@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Arial, sans-serif" fill="white">
+<defs>
+<radialGradient id="b" cx="0" cy="0" r="0.9"><stop stop-color="#203968"/><stop offset="1" stop-color="#0b0f19"/></radialGradient>
+<radialGradient id="g" cx="1" cy="1" r=".6"><stop stop-color="#106953" stop-opacity=".64"/><stop offset="1" stop-color="#0b0f19" stop-opacity="0"/></radialGradient>
+<rect id="card" width="164" height="101" rx="12" fill="white" fill-opacity=".07" stroke="white" stroke-opacity=".1"/>
+</defs>
+<path fill="url(#b)" d="M0 0h760v440H0z"/><path fill="url(#g)" d="M0 0h760v440H0z"/>
+<path fill="white" opacity=".06" d="M0 0h760v61H0z"/>
+<g font-weight="bold"><path d="m23 34 13 6 14-6v5l-14 6-13-6z" fill="#37a6ee"/><path d="m23 27 13 6 14-6v5l-14 6-13-6z" fill="#ff6541"/><path d="m23 21 13-5 14 5-14 6z" fill="#52efaa"/>
+<text x="57" y="37" font-size="19" fill="#39cf73">PrimeBooks</text>
+<rect x="576" y="14" width="70" height="33" rx="7" fill="#2563eb"/><rect x="655" y="14" width="83" height="33" rx="7" fill="#22c55e"/>
+<g text-anchor="middle">
+<text x="611" y="35" font-size="13">Login</text><text x="696" y="35" font-size="13" fill="#07151e">Sign Up</text>
+<text x="380" y="155" font-size="40" letter-spacing="-1">Manage Books Like a Pro</text>
+<text x="380" y="188" fill="#c4cada" font-weight="400" font-size="17">Organize, track and manage your books in one place</text>
+<rect x="316" y="215" width="128" height="40" fill="white" rx="11"/><text x="380" y="240" font-size="14" fill="#12161e">Get Started</text>
+<g transform="translate(28 308)">
+<use href="#card"/><use href="#card" x="180"/><use href="#card" x="360"/><use href="#card" x="540"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72 23h20v24H72q-4-1-4-4V27q0-4 4-4Zm-4 20q0-3 4-3h20" stroke="#6ba5ff"/>
+<path d="m250 46 2-8 17-17 6 6-17 17-8 2Zm16-22 6 6" stroke="#ffc868"/>
+<path d="M430 26h24m-17 0v-5h10v5m-14 1 2 20h14l2-20m-12 5v9m6-9v9" stroke="#9dbbd1"/>
+<path d="M622 26q-6-5-14-3v21q8-2 14 3 6-5 14-3V23q-8-2-14 3v21" stroke="#6ce4ce"/>
+</g>
+<text x="82" y="78">Add Books</text><text x="262" y="78">Edit Books</text><text x="442" y="78">Delete Books</text><text x="622" y="78">Read Notes</text></g></g></g></svg>
