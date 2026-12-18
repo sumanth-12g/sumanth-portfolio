@@ -1033,76 +1033,39 @@
             >
           </div>
         </div>
-        <form
-          class="reveal"
-          name="contact"
-          method="post"
-          action="/thanks.html"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-        >
-          <input type="hidden" name="form-name" value="contact" />
-          <p hidden>
-            <label
-              >Leave blank
-              <input name="bot-field" tabindex="-1" autocomplete="off"
-            /></label>
-          </p>
+        <form class="reveal" name="contact" method="POST" action="https://formsubmit.co/sumanthusorab@gmail.com">
+          <!-- Email subject -->
+          <input type="hidden" name="_subject" value="New Enquiry from Sumanth's Portfolio" />
+        
+          <!-- Thank-you page redirection -->
+          <input type="hidden" name="_next" value="https://sumanth-12g.github.io/sumanth-portfolio/thanks.html" />
+        
+          <!-- Email notification layout -->
+          <input type="hidden" name="_template" value="table" />
+        
+          <!-- Spam protection -->
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          
           <fieldset>
             <legend>What’s this about?</legend>
             <div class="topics">
-              <label
-                ><input
-                  type="radio"
-                  name="topic"
-                  value="Job opportunity"
-                  checked
-                /><span>Job opportunity</span></label
-              >
-              <label
-                ><input type="radio" name="topic" value="Project" /><span
-                  >Project</span
-                ></label
-              >
-              <label
-                ><input type="radio" name="topic" value="Other" /><span
-                  >Other</span
-                ></label
-              >
+              <label><input type="radio" name="topic" value="Job opportunity" checked /><span>Job opportunity</span></label>
+              <label><input type="radio" name="topic" value="Project" /><span>Project</span></label>
+              <label><input type="radio" name="topic" value="Other" /><span>Other</span></label>
             </div>
           </fieldset>
           <div class="fields">
             <div>
               <label for="name">Name</label>
-              <input
-                id="name"
-                name="name"
-                autocomplete="name"
-                maxlength="100"
-                pattern=".*\S.*"
-                required
-              />
+              <input id="name" name="name" autocomplete="name" maxlength="100" pattern=".*\S.*" required />
             </div>
             <div>
               <label for="emailaddress">Email address</label>
-              <input
-                id="emailaddress"
-                name="email"
-                type="email"
-                autocomplete="email"
-                maxlength="254"
-                required
-              />
+              <input id="emailaddress" name="email" type="email" autocomplete="email" maxlength="254" required />
             </div>
           </div>
           <label for="message">Message</label>
-          <textarea
-            id="message"
-            name="message"
-            rows="4"
-            maxlength="3000"
-            required
-          ></textarea>
+          <textarea id="message" name="message" rows="4" maxlength="3000" required></textarea>
           <div class="form-actions">
             <button class="button primary" type="submit">
               <svg class="icon mail" aria-hidden="true">
