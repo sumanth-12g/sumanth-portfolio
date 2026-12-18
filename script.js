@@ -212,41 +212,27 @@ get("#copy").addEventListener("click", async () => {
   }
   resetCopy = setTimeout(() => (copied.textContent = ""), 4500);
 });
+
 get("#year").textContent = new Date().getFullYear();
 
-// Netlify receives native POST requests. Other hosts offer an explicit email draft.
+// Contact form - FormSubmit integration
 const form = get('form[name="contact"]');
 const message = get("#message");
-const hostedForm = location.hostname.endsWith(".netlify.app");
 const statusLine = get("#form-status");
+const counter = get("#length");
+
+// Message validation and character counter
 message.addEventListener("input", () => {
   message.setCustomValidity(
-    message.value && !message.value.trim() ? "Please enter a message." : "",
+    message.value && !message.value.trim()
+      ? "Please enter a message."
+      : ""
   );
+
+  counter.textContent = `${message.value.length} / ${message.maxLength}`;
 });
-if (!hostedForm) {
-  get("form button span").textContent = "Open email draft";
-  statusLine.textContent = "Review and send your message in your email app.";
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const data = new FormData(form);
-    if (data.get("bot-field")) return;
-    const subject = data.get("topic") + " from " + data.get("name").trim();
-    const body = [
-      data.get("message").trim(),
-      "",
-      data.get("name").trim(),
-      data.get("email"),
-    ].join("\r\n");
-    location.href =
-      address.href +
-      "?subject=" +
-      encodeURIComponent(subject) +
-      "&body=" +
-      encodeURIComponent(body);
-    statusLine.textContent =
-      "If your email app didn’t open, email " +
-      address.textContent +
-      " directly.";
-  });
-}
+
+// Form submission feedback
+form.addEventListener("submit", () => {
+  statusLine.textContent = "Sending your message...";
+});
